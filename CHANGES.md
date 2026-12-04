@@ -1,5 +1,10 @@
 # Changes
 
+## 1.3.1 (2026-12-04)
+
+- Course backup and restore keep the learning time of the course and its activities when user data is included; restoring into an existing course keeps the larger figures for each user and day.
+- About page: the maintainer website link is removed.
+
 ## 1.3.0 (2026-11-25)
 
 - About page (Site administration → Plugins → Local plugins → LearnMetrics → About): the installed release, the supported Moodle versions, the maintainer's website and links to the documentation, issues and changes. The settings page moved into the same LearnMetrics category; its address is unchanged.

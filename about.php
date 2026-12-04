@@ -15,7 +15,7 @@
 // along with Moodle.  If not, see <https://www.gnu.org/licenses/>.
 
 /**
- * About LearnMetrics: release, maintainer, documentation and support.
+ * About LearnMetrics: release, documentation and support.
  *
  * @package    local_learnmetrics
  * @copyright  2026 Biruh Alemnew <biruh@biruh.org>
@@ -37,9 +37,6 @@ $context = [
         'release' => $plugin->release,
         'moodle' => intdiv($from, 100) . '.' . ($from % 100) . '–' . intdiv($to, 100) . '.' . ($to % 100),
     ]),
-    'maintainer' => [
-        ['url' => 'https://biruh.org/', 'name' => get_string('about_website', 'local_learnmetrics')],
-    ],
     'support' => [
         ['url' => $repository . '#readme', 'name' => get_string('about_documentation', 'local_learnmetrics')],
         ['url' => $repository . '/issues', 'name' => get_string('about_issues', 'local_learnmetrics')],
